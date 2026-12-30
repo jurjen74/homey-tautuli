@@ -464,7 +464,7 @@ class TautulliDevice extends Homey.Device {
     }
   }
 
-  async onDeleted() {
+  onDeleted() {
     this._stopPolling();
   }
 
